@@ -1,0 +1,213 @@
+body{
+    background-color: rgb(210, 220, 228);
+}
+.card{
+    width: 100%;
+    height: 150px;
+    background-color: rgb(52, 52, 131);
+    border-radius: 10px;
+}
+.card h2{
+    padding-top: 20px;
+    margin-bottom: 10px;
+    text-align: center;
+    color: white;;
+}
+.card h5{
+    margin-top: 5px;
+    text-align: center;
+    color: rgb(185, 185, 224);
+}
+.nav{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+.contact-bton{
+    background-color: rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+    padding: 12px 22px;
+    color: white;
+}
+
+.about{
+    width: 100%;
+    height: 200px;
+    border-radius: 10px;
+    background-color:white;
+}
+.about h3{
+    padding-top: 15px;
+    padding-left: 15px;
+    color: rgb(52, 52, 131);
+} 
+.about img{
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.about button{
+    color: white;
+    background-color: rgb(52, 52, 131) ;
+    border-radius: 10px;
+}
+.skills{
+    width: 100%;
+    height: 250px;
+    border-radius: 10px;
+    background-color:white;
+}
+.skills h3{
+    padding-top: 15px;
+    padding-left: 15px;
+    color: rgb(52, 52, 131);
+} 
+.skills p{
+    padding-left: 10px;
+}
+.html{
+    background-color: rgb(235, 235, 251);
+    padding-left:10px ;
+    margin-left: 15px;
+    padding-right: 10px;
+    margin-right: 10px;
+    border-radius: 10px;
+}
+.html h5{
+    padding-top: 15px;
+    padding-left: 15px;
+    color: rgb(52, 52, 131);
+} 
+.html p{
+    padding-bottom: 10px;
+}
+.css{
+    background-color: rgb(235, 235, 251);
+    padding-left:10px ;
+    padding-right: 10px;
+    margin-right: 10px;
+    border-radius: 10px;
+}
+.css h5{
+    padding-top: 15px;
+    padding-left: 15px;
+    color: rgb(52, 52, 131);
+} 
+.css p{
+    padding-bottom: 10px;
+}
+.js{
+    background-color: rgb(235, 235, 251);
+    padding-left:10px ;
+    padding-right: 10px;
+    margin-right: 10px;
+    border-radius: 10px;
+}
+.js h5{
+    padding-top: 15px;
+    padding-left: 15px;
+    color: rgb(52, 52, 131);
+} 
+.js p{
+    padding-bottom: 10px;
+}
+.react{
+    background-color: rgb(235, 235, 251);
+    padding-left:10px ;
+    padding-right: 10px;
+    border-radius: 10px;
+}
+.react h5{
+    padding-top: 15px;
+    padding-left: 15px;
+    color: rgb(52, 52, 131);
+} 
+.react p{
+    padding-bottom: 10px;
+}
+.experience{
+    width: 100%;
+    height: 500px;
+    border-radius: 10px;
+    background-color:white; ;
+}
+.experience h3{
+    padding-top: 15px;
+    padding-left: 15px;
+    color: rgb(52, 52, 131);
+}
+
+.senior{
+    margin-left: 10px;
+    margin-right: 10px;
+    background-color: rgb(235, 235, 251);
+    border-radius: 10px;
+    border:rgb(52, 52, 131);
+}
+.experience .senior img{
+    padding-top: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.experience .senior p{
+    margin-left: 20px;
+    padding-bottom: 20px;
+}
+.frontend{
+    margin-left: 10px;
+    margin-right: 10px;
+    background-color: rgb(235, 235, 251);
+    border-radius: 10px;
+    border:rgb(52, 52, 131);
+}
+.experience .frontend img{
+    padding-top: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.experience .frontend p{
+    margin-left: 20px;
+    padding-bottom: 20px;
+}
+.contact{
+     width: 100%;
+    height: 170px;
+    border-radius: 10px;
+    background-color: rgb(52, 52, 131); ;
+}
+.contact h3{
+    padding-top: 15px;
+    padding-left: 15px;
+    color: white;
+} 
+.contact p{
+    color: white;
+    padding-left: 15px;
+    padding-bottom: 10px;
+}
+.contact .table{
+    padding-left: 15px;
+} 
+.contact-btn{
+    background-color: rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+    padding: 12px 22px;
+    color: white;
+}
+
+
+
+
